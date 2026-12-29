@@ -1,8 +1,8 @@
 ![AMOVLAB × ROBOSN — Open-source robotics](assets/en.png)
 
-**[ROBOSN ↗](https://robosn.com)** designs flight controllers, onboard computers and data links for drone manufacturers.
+**[ROBOSN ↗](https://robosn.com)** builds core robotics components, indoor inspection drones, and integrated unmanned systems.
 
-**[AMOVLAB ↗](https://amovlab.com)** builds open-source tools for robotics research and education, including Prometheus and SpireCV.
+Founded in 2016, **[Amovlab ↗](https://amovlab.com)** develops open-source tools such as Prometheus for mobile robotics research and education.
 
 ## 3D mapping
 
